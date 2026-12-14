@@ -1,0 +1,65 @@
+# 3D Web Study
+
+[English](README.md)
+
+Eu quero fazer sites com 3D e animação de scroll e vender pra negócios locais. Eu uso IA pra escrever a maior parte do código, e não pretendo escrever todo o Three.js e o GSAP na mão. Mas quero entender o suficiente pra ler o que ela gera, revisar, arrumar quando quebrar e saber por que uma cena fica boa ou pesada. Eu já sei usar o Blender, então modelo as peças eu mesmo e uso bibliotecas grátis e ferramentas de IA pra ir mais rápido.
+
+Então tô estudando Three.js, animação de scroll com GSAP, Blender pra web e performance, do básico pra cima, focando no que eu preciso pra isso.
+
+Esse repositório é onde eu guardo as minhas anotações desse estudo.
+
+## Como tá organizado
+
+As anotações ficam em `notes/`, separadas por área: `threejs`, `gsap`, `blender`, `performance` e `real-places`. Cada sessão de estudo tem sua própria pasta numerada dentro da área, na ordem em que eu estudei. Uma sessão pode cobrir vários temas, e a anotação separa eles com títulos. Toda pasta tem a mesma anotação em dois idiomas: `.en.md` pra inglês e `.pt-BR.md` pra português. As pastas vazias com `.gitkeep` só guardam o nome do próximo tema.
+
+A pasta `examples/` é pras coisas que eu construo enquanto estudo. Cada projeto tem que terminar publicado e funcionando.
+
+A pasta `assets/` só guarda os modelos `.glb` finais e otimizados que os exemplos usam. Arquivos do Blender, texturas pesadas e escaneamentos ficam fora do Git, e o [assets/README.pt-BR.md](assets/README.pt-BR.md) explica onde eles ficam.
+
+Os temas que eu ainda quero estudar tão no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.md), em listas por área e nível.
+
+## Projetos
+
+| Projeto | Status |
+|---|---|
+| [Bolinha quicando com scroll](examples/bouncing-ball/README.pt-BR.md) | planejado |
+| [Site de marcenaria com scroll](examples/woodshop-scroll/README.pt-BR.md) | planejado |
+
+## Anotações
+
+### Three.js
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+### GSAP e scroll
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+### Blender pra web
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+### Performance
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+### Lugares reais
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+## Como eu estudo
+
+Eu assisto ou leio alguma coisa sobre o tema, escrevo as anotações com as minhas palavras e depois reviso pra corrigir o que entendi errado. Quando dá, eu ligo o tema com um projeto que eu tô fazendo, tipo o [site de marcenaria com scroll](examples/woodshop-scroll/README.pt-BR.md).
+
+## Referências
+
+- [Discover three.js](https://discoverthreejs.com), série de tutoriais grátis
+- [Manual do three.js](https://threejs.org/manual/)
+- [GSAP Learning Center](https://gsap.com/community/learning)
+- [Poly Haven](https://polyhaven.com), modelos, texturas e HDRIs grátis em CC0
+- [Kenney](https://kenney.nl) e [Quaternius](https://quaternius.com), modelos low poly grátis em CC0

@@ -1,0 +1,65 @@
+# 3D Web Study
+
+[Português](README.pt-BR.md)
+
+I want to build websites with 3D and scroll animation and sell them to local businesses. I use AI to write most of the code, and I don't plan to write all the Three.js and GSAP by hand. But I want to understand it well enough to read what it generates, review it, fix it when it breaks and know why a scene looks good or runs slow. I already know Blender, so I model the pieces myself and use free libraries and AI tools to go faster.
+
+So I'm studying Three.js, scroll animation with GSAP, Blender for the web and performance, from the basics up, focusing on what I need to do that.
+
+This repository is where I keep my notes from that.
+
+## How it's organized
+
+Notes live in `notes/`, split by area: `threejs`, `gsap`, `blender`, `performance` and `real-places`. Each study session has its own numbered folder inside its area, in the order I studied it. A session can cover several topics, and the note separates them with headings. Every folder has the same note in two languages: `.en.md` for English and `.pt-BR.md` for Portuguese. Empty folders with a `.gitkeep` only hold the name of the next topic.
+
+The `examples/` folder is for the things I build while studying. Each project has to end up published and working.
+
+The `assets/` folder only holds the final, optimized `.glb` models used by the examples. Blender files, heavy textures and scans stay out of Git, and [assets/README.md](assets/README.md) explains where they live.
+
+The topics I still want to study are in [ROADMAP.md](ROADMAP.md), as checklists by area and level.
+
+## Projects
+
+| Project | Status |
+|---|---|
+| [Bouncing ball with scroll](examples/bouncing-ball/README.md) | planned |
+| [Woodshop scroll site](examples/woodshop-scroll/README.md) | planned |
+
+## Notes
+
+### Three.js
+
+| # | Topic | English | Português |
+|---|---|---|---|
+
+### GSAP and scroll
+
+| # | Topic | English | Português |
+|---|---|---|---|
+
+### Blender for the web
+
+| # | Topic | English | Português |
+|---|---|---|---|
+
+### Performance
+
+| # | Topic | English | Português |
+|---|---|---|---|
+
+### Real places
+
+| # | Topic | English | Português |
+|---|---|---|---|
+
+## How I study
+
+I watch or read something about the topic, write the notes in my own words, and then review them to fix what I got wrong. When I can, I connect the topic to a project I'm building, like the [woodshop scroll site](examples/woodshop-scroll/README.md).
+
+## References
+
+- [Discover three.js](https://discoverthreejs.com), free tutorial series
+- [three.js manual](https://threejs.org/manual/)
+- [GSAP Learning Center](https://gsap.com/community/learning)
+- [Poly Haven](https://polyhaven.com), free CC0 models, textures and HDRIs
+- [Kenney](https://kenney.nl) and [Quaternius](https://quaternius.com), free CC0 low poly models
