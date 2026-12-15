@@ -10,7 +10,7 @@ As perguntas embaixo de cada tema são o que eu quero conseguir responder com as
 
 ### Nível 1: básico
 
-- [ ] Cena, câmera, renderizador e o loop de renderização
+- [x] Cena, câmera, renderizador e o loop de renderização
   - O que a cena, a câmera e o renderizador fazem cada um?
   - O que é o loop de renderização e por que a página redesenha várias vezes por segundo?
   - Como eu ajusto o canvas quando a janela muda de tamanho?

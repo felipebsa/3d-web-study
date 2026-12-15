@@ -10,7 +10,7 @@ The questions under each topic are what I want to be able to answer in my own wo
 
 ### Level 1: basics
 
-- [ ] Scene, camera, renderer and the render loop
+- [x] Scene, camera, renderer and the render loop
   - What do the scene, the camera and the renderer each do?
   - What is the render loop and why does the page redraw many times per second?
   - How do I resize the canvas when the window changes?

@@ -31,6 +31,7 @@ The topics I still want to study are in [ROADMAP.md](ROADMAP.md), as checklists 
 
 | # | Topic | English | Português |
 |---|---|---|---|
+| 01 | Scene, camera, renderer and the render loop | [English](notes/threejs/01-scene-camera-renderer-loop/notes.en.md) | [Português](notes/threejs/01-scene-camera-renderer-loop/notes.pt-BR.md) |
 
 ### GSAP and scroll
 

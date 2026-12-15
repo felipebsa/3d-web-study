@@ -31,6 +31,7 @@ Os temas que eu ainda quero estudar tão no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.md)
 
 | # | Tema | English | Português |
 |---|---|---|---|
+| 01 | Cena, câmera, renderizador e o loop de renderização | [English](notes/threejs/01-scene-camera-renderer-loop/notes.en.md) | [Português](notes/threejs/01-scene-camera-renderer-loop/notes.pt-BR.md) |
 
 ### GSAP e scroll
 
