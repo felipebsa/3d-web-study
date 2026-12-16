@@ -25,6 +25,11 @@ The topics I still want to study are in [ROADMAP.md](ROADMAP.md), as checklists 
 | [Bouncing ball with scroll](examples/bouncing-ball/README.md) | planned |
 | [Woodshop scroll site](examples/woodshop-scroll/README.md) | planned |
 
+## Labs
+
+- [lab-01](./lab-01): spinning cube with scene, camera, renderer and render loop.
+- [lab-02](./lab-02): bouncing sphere with light, material and shadow.
+
 ## Notes
 
 ### Three.js
@@ -32,6 +37,8 @@ The topics I still want to study are in [ROADMAP.md](ROADMAP.md), as checklists 
 | # | Topic | English | Português |
 |---|---|---|---|
 | 01 | Scene, camera, renderer and the render loop | [English](notes/threejs/01-scene-camera-renderer-loop/notes.en.md) | [Português](notes/threejs/01-scene-camera-renderer-loop/notes.pt-BR.md) |
+| 02 | Setup: npm, importmap and modules | [English](notes/threejs/02-setup-npm-modulos/notes.en.md) | [Português](notes/threejs/02-setup-npm-modulos/notes.pt-BR.md) |
+| 03 | Light, material and shadow | [English](notes/threejs/03-luz-material-sombra/notes.en.md) | [Português](notes/threejs/03-luz-material-sombra/notes.pt-BR.md) |
 
 ### GSAP and scroll
 

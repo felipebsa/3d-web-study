@@ -25,6 +25,11 @@ Os temas que eu ainda quero estudar tão no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.md)
 | [Bolinha quicando com scroll](examples/bouncing-ball/README.pt-BR.md) | planejado |
 | [Site de marcenaria com scroll](examples/woodshop-scroll/README.pt-BR.md) | planejado |
 
+## Labs
+
+- [lab-01](./lab-01): cubo girando com cena, câmera, renderizador e loop de renderização.
+- [lab-02](./lab-02): esfera quicando com luz, material e sombra.
+
 ## Anotações
 
 ### Three.js
@@ -32,6 +37,8 @@ Os temas que eu ainda quero estudar tão no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.md)
 | # | Tema | English | Português |
 |---|---|---|---|
 | 01 | Cena, câmera, renderizador e o loop de renderização | [English](notes/threejs/01-scene-camera-renderer-loop/notes.en.md) | [Português](notes/threejs/01-scene-camera-renderer-loop/notes.pt-BR.md) |
+| 02 | Setup: npm, importmap e módulos | [English](notes/threejs/02-setup-npm-modulos/notes.en.md) | [Português](notes/threejs/02-setup-npm-modulos/notes.pt-BR.md) |
+| 03 | Luz, material e sombra | [English](notes/threejs/03-luz-material-sombra/notes.en.md) | [Português](notes/threejs/03-luz-material-sombra/notes.pt-BR.md) |
 
 ### GSAP e scroll
 
