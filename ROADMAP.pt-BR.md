@@ -14,11 +14,13 @@ As perguntas embaixo de cada tema são o que eu quero conseguir responder com as
   - O que a cena, a câmera e o renderizador fazem cada um?
   - O que é o loop de renderização e por que a página redesenha várias vezes por segundo?
   - Como eu ajusto o canvas quando a janela muda de tamanho?
-- [ ] Malhas, materiais e luzes
+- [x] Malhas, materiais e luzes
   - Do que uma malha é feita?
   - O que a rugosidade e a metalicidade mudam?
   - Qual a diferença entre luz ambiente, direcional e pontual?
-- [ ] Sombras e iluminação de ambiente
+- [ ] Sombras e iluminação de ambiente (sombras feitas, HDRI pendente)
+  - [x] Sombras
+  - [ ] HDRI pendente
   - O que uma luz, um objeto e um chão precisam cada um pra projetar e receber sombra?
   - O que é um HDRI e como ele ilumina uma cena?
   - Por que um objeto sem sombra parece que tá flutuando?
@@ -144,3 +146,13 @@ As perguntas embaixo de cada tema são o que eu quero conseguir responder com as
   - Como eu transformo um lugar numa cena low poly simples no Blender?
   - Quais detalhes valem manter pra as pessoas reconhecerem o lugar?
   - Quando isso é melhor que um escaneamento?
+
+## Pra conferir depois
+
+- O sinal e a faixa de valores típicos do bias.
+- Se com +0.05 o chão inteiro ficava mesmo em sombra.
+- Como as intensidades das luzes mudaram na versão nova do three.js.
+- Se o `^` aceita só 0.187.x em versões que começam com 0.
+- Em que versão o three.js abandonou o arquivo global `THREE` (acho que perto da 160).
+- A opção "+Y Up" do exportador do Blender.
+- O limite de 2 no pixel ratio.

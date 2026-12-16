@@ -14,11 +14,13 @@ The questions under each topic are what I want to be able to answer in my own wo
   - What do the scene, the camera and the renderer each do?
   - What is the render loop and why does the page redraw many times per second?
   - How do I resize the canvas when the window changes?
-- [ ] Meshes, materials and lights
+- [x] Meshes, materials and lights
   - What is a mesh made of?
   - What do roughness and metalness change?
   - What is the difference between ambient, directional and point light?
-- [ ] Shadows and environment lighting
+- [ ] Shadows and environment lighting (shadows done, HDRI pending)
+  - [x] Shadows
+  - [ ] HDRI pending
   - What do a light, an object and a floor each need to cast and receive a shadow?
   - What is an HDRI and how does it light a scene?
   - Why does an object with no shadow look like it is floating?
@@ -144,3 +146,13 @@ The questions under each topic are what I want to be able to answer in my own wo
   - How do I turn a place into a simple low poly scene in Blender?
   - Which details are worth keeping so people recognize the place?
   - When is this better than a scan?
+
+## To check later
+
+- The sign and the typical range of bias values.
+- Whether with +0.05 the whole floor really went into shadow.
+- How light intensities changed in the new three.js version.
+- Whether `^` accepts only 0.187.x for versions starting with 0.
+- In which version three.js dropped the global `THREE` file (I think near 160).
+- The "+Y Up" option in the Blender exporter.
+- The limit of 2 on pixel ratio.
