@@ -12,6 +12,8 @@ Think of a film set. The scene is the set, the camera is where I film from, the 
 
 The scene is the world, a container. Everything I want to see (objects, lights) has to be added to it. If I create an object and forget to add it, it exists in memory but never shows up. The scene holds the objects, the renderer does not.
 
+Creating the geometry, the material and the mesh does not put anything in the scene. What connects the object to the scene is a separate line, `scene.add`.
+
 ## Camera
 
 The camera is the point of view: where I look at the scene from, and where I look. I use `PerspectiveCamera` because it imitates the eye. Things far away look smaller, which gives the feeling of depth.
@@ -43,11 +45,15 @@ Updating without rendering: the change happens but I do not see it. Rendering wi
 
 ## Resize
 
-When the window changes size, or the phone rotates, the fix does not happen inside the loop. It happens when the window reports the new size. Two things need updating: the renderer size and the camera `aspect`. After changing `aspect`, the camera has to recalculate its projection. There is a method for that, `updateProjectionMatrix`, which I have not used yet. If I forget, the image looks stretched or blurry.
+When the window changes size, or the phone rotates, the fix does not happen inside the loop. It happens when the window reports the new size. The listener does three things: updates the camera `aspect` (width divided by height), updates the renderer size, and tells the camera to recalculate its projection (`updateProjectionMatrix`). If I forget, the image looks stretched or blurry.
+
+The `projectionMatrix` is a table of math the camera uses to turn a 3D point in the world into a 2D point on the screen, using `fov`, `aspect`, `near` and `far`. If the `aspect` changes, the table is stale and must be recalculated.
 
 ## Mesh: geometry and material
 
-A visible object (mesh) has two parts. The geometry is the physical shape, like the mesh in Blender. The material is the look: color, shine, and there are ready-made types (a basic one, a metallic one, and so on). Some materials depend on light and look black without it. I will see that in the lighting stage.
+A visible object (mesh) has two parts. The geometry is the physical shape, like the mesh in Blender. The material is the look: color, shine, and there are ready-made types (a basic one, a metallic one, and so on). Some materials depend on light and look black without it. 
+
+The cube from the first lab, with the Standard material and no light at all, came out black, as expected. The Basic material ignores light, so it shows a flat color with no shading. Both accept a color (I used hexadecimal with my palette: cream for the background and olive green for the object). Standard is the one that depends on light, and it is the one we will use for the rest of the project. More in [Light, material and shadow](../03-luz-material-sombra/notes.en.md).
 
 ## Coordinates and Blender
 
@@ -61,7 +67,9 @@ It works like parenting in Blender (Ctrl+P). In three.js I group objects: when I
 
 ## Delta time
 
-If I move the ball "one step per frame", on a 120 Hz screen it moves twice as fast as on a 60 Hz one. This is a subtle bug. The fix is to move by time: measure how long passed since the previous frame (delta time) and multiply the speed by it. three.js has a `Clock` to measure this. I am not sure it is still the recommended one in the newest version.
+If I move the ball "one step per frame", on a 120 Hz screen it moves twice as fast as on a 60 Hz one. This is a subtle bug. The fix is to move by time: measure how long passed since the previous frame (delta time) and multiply the speed by it. three.js has `Timer` to measure this. It has an `update` method that must be called every frame, and `getDelta` returns the time in seconds. Milliseconds are only the timestamp that goes into `update`. Movement speed depends on that delta and not on fps.
+
+`Clock` has been marked as deprecated since version r183, with a warning to use `Timer` (I checked it in the source of version 0.187.0).
 
 When the animation runs faster on one device than on another, the first suspect is missing delta time.
 
@@ -100,7 +108,8 @@ The goal is not to memorize this flow. It is to understand enough to review, tes
 ## To check later
 
 - The "+Y Up" option in the Blender exporter.
-- Whether `Clock` is still the recommended way to get delta time.
 - The limit of 2 on pixel ratio.
 - Which three.js version the Discover three.js book uses, compared to the version in my project.
 - Whether the default no-light behavior (flat color) described in an old web.dev article is still the same today.
+
+Related lab: [lab-01](../../../lab-01/README.md)

@@ -12,6 +12,8 @@ Pensa num set de filmagem. A cena é o cenário, a câmera é de onde eu filmo, 
 
 A cena é o mundo, um container. Tudo que eu quero ver (objetos, luzes) precisa ser adicionado nela. Se eu crio um objeto e esqueço de adicionar, ele existe na memória mas nunca aparece. Quem guarda os objetos é a cena, não o renderizador.
 
+Criar a geometria, o material e a malha (mesh) não coloca nada na cena. Quem liga o objeto à cena é uma linha separada, o `scene.add`.
+
 ## Câmera
 
 A câmera é o ponto de vista: de onde eu olho pra cena e pra onde. Eu uso a `PerspectiveCamera` porque ela imita o olho. O que está longe fica menor, e isso dá a sensação de profundidade.
@@ -43,11 +45,15 @@ Atualizar sem renderizar: a mudança acontece mas eu não vejo. Renderizar sem a
 
 ## Resize
 
-Quando a janela muda de tamanho, ou o celular gira, o ajuste não acontece dentro do loop. Acontece quando a janela avisa o novo tamanho. Duas coisas precisam ser atualizadas: o tamanho do renderizador e o `aspect` da câmera. Depois de mudar o `aspect`, a câmera precisa recalcular a projeção. Existe um método pra isso, o `updateProjectionMatrix`, que eu ainda não usei. Se eu esquecer, a imagem fica esticada ou borrada.
+Quando a janela muda de tamanho, ou o celular gira, o ajuste não acontece dentro do loop. Acontece quando a janela avisa o novo tamanho. O listener faz três coisas: atualiza o `aspect` da câmera (largura dividida por altura), atualiza o tamanho do renderizador, e manda a câmera recalcular a projeção (`updateProjectionMatrix`). Se eu esquecer, a imagem fica esticada ou borrada.
+
+A `projectionMatrix` é uma tabela de contas que a câmera usa pra transformar um ponto 3D do mundo em um ponto 2D na tela, usando `fov`, `aspect`, `near` e `far`. Mudou o `aspect`, a tabela fica velha e precisa ser recalculada.
 
 ## Malha: geometria e material
 
-Um objeto visível (malha, ou mesh) tem duas partes. A geometria é a forma física, como a malha do Blender. O material é a aparência: cor, brilho, e existem tipos prontos (um básico, um metálico, e assim por diante). Alguns materiais dependem de luz e ficam pretos sem ela. Vou ver isso na etapa de luz.
+Um objeto visível (malha, ou mesh) tem duas partes. A geometria é a forma física, como a malha do Blender. O material é a aparência: cor, brilho, e existem tipos prontos (um básico, um metálico, e assim por diante). Alguns materiais dependem de luz e ficam pretos sem ela. 
+
+O cubo do primeiro lab, com o material Standard e sem nenhuma luz, ficou preto, como esperado. O material Basic ignora luz, então aparece com a cor chapada, sem sombreado. Os dois aceitam cor (usei hexadecimal com a minha paleta: creme no fundo e verde oliva no objeto). O Standard é o que depende de luz e é o que vamos usar no resto do projeto. Mais em [Luz, material e sombra](../03-luz-material-sombra/notes.pt-BR.md).
 
 ## Coordenadas e Blender
 
@@ -61,7 +67,9 @@ Funciona como o parent do Blender (Ctrl+P). No three.js eu agrupo objetos: quand
 
 ## Delta time
 
-Se eu mover a bolinha "um passo por quadro", numa tela de 120 Hz ela anda o dobro da velocidade de uma de 60 Hz. É um bug sutil. A solução é mover por tempo: medir quanto tempo passou desde o quadro anterior (delta time) e multiplicar a velocidade por isso. O three.js tem um `Clock` pra medir isso. Não tenho certeza se ele ainda é o recomendado na versão mais nova.
+Se eu mover a bolinha "um passo por quadro", numa tela de 120 Hz ela anda o dobro da velocidade de uma de 60 Hz. É um bug sutil. A solução é mover por tempo: medir quanto tempo passou desde o quadro anterior (delta time) e multiplicar a velocidade por isso. O three.js tem o `Timer` pra medir isso. Ele tem um método `update`, que precisa ser chamado a cada quadro, e o `getDelta` devolve o tempo em segundos. Os milissegundos são só o horário que entra no `update`. A velocidade do movimento depende desse delta e não do fps.
+
+O `Clock` está marcado como obsoleto desde a versão r183, com aviso pra usar o `Timer` (conferi no código da versão 0.187.0).
 
 Quando a animação roda mais rápida num aparelho que em outro, a primeira suspeita é a falta de delta time.
 
@@ -100,7 +108,8 @@ O objetivo não é decorar esse fluxo. É entender o suficiente pra revisar, tes
 ## Pra conferir depois
 
 - A opção "+Y Up" do exportador do Blender.
-- Se o `Clock` ainda é o recomendado pra delta time.
 - O limite de 2 no pixel ratio.
 - Qual versão do three.js o livro Discover three.js usa, comparada com a versão do meu projeto.
 - Se o comportamento padrão sem luz (cor chapada) descrito num artigo antigo do web.dev continua igual hoje.
+
+Lab relacionado: [lab-01](../../../lab-01/README.pt-BR.md)
