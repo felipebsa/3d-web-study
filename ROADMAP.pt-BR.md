@@ -156,3 +156,6 @@ As perguntas embaixo de cada tema são o que eu quero conseguir responder com as
 - Em que versão o three.js abandonou o arquivo global `THREE` (acho que perto da 160).
 - A opção "+Y Up" do exportador do Blender.
 - O limite de 2 no pixel ratio.
+- Se o `GLTFLoader` do three.js lê `EXT_texture_webp`.
+- A versão do three.js usada no lab-03b (não atualizar no lab-04).
+- A licença do GSAP num site de cliente.
