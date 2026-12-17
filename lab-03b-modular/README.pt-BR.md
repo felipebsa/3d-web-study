@@ -28,6 +28,8 @@ O progresso segue um caminho só: `scroll.js` → `estado.js` → `loop.js`. Só
 
 ## Notas
 
+- [Arquitetura modular](../notes/threejs/04-arquitetura-modular/notes.pt-BR.md)
+- [GSAP e ScrollTrigger: tween, timeline, scrub e pin](../notes/gsap/01-scrolltrigger-scrub-pin/notes.pt-BR.md)
 - [Cena, câmera, renderizador e o loop de renderização](../notes/threejs/01-scene-camera-renderer-loop/notes.pt-BR.md)
 - [Setup: npm, importmap e módulos](../notes/threejs/02-setup-npm-modulos/notes.pt-BR.md)
 - [Luz, material e sombra](../notes/threejs/03-luz-material-sombra/notes.pt-BR.md)

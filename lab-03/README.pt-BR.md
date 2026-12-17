@@ -17,8 +17,7 @@ No topo do `main.js`, `TAMANHO_DO_SCROLL` define quanto se rola (em alturas de t
 
 ## Notas
 
-Ainda não há nota sobre GSAP. Estas cobrem a parte de Three.js:
-
+- [GSAP e ScrollTrigger: tween, timeline, scrub e pin](../notes/gsap/01-scrolltrigger-scrub-pin/notes.pt-BR.md)
 - [Luz, material e sombra](../notes/threejs/03-luz-material-sombra/notes.pt-BR.md)
 - [Setup: npm, importmap e módulos](../notes/threejs/02-setup-npm-modulos/notes.pt-BR.md)
 - [Cena, câmera, renderizador e o loop de renderização](../notes/threejs/01-scene-camera-renderer-loop/notes.pt-BR.md)
