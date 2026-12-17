@@ -29,6 +29,8 @@ The topics I still want to study are in [ROADMAP.md](ROADMAP.md), as checklists 
 
 - [lab-01](./lab-01): spinning cube with scene, camera, renderer and render loop.
 - [lab-02](./lab-02): bouncing sphere with light, material and shadow.
+- [lab-03](./lab-03): sphere driven by scroll with GSAP and ScrollTrigger.
+- [lab-03b-modular](./lab-03b-modular): lab-03 split into modules.
 
 ## Notes
 

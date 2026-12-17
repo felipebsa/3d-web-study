@@ -29,6 +29,8 @@ Os temas que eu ainda quero estudar tão no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.md)
 
 - [lab-01](./lab-01): cubo girando com cena, câmera, renderizador e loop de renderização.
 - [lab-02](./lab-02): esfera quicando com luz, material e sombra.
+- [lab-03](./lab-03): esfera controlada pelo scroll com GSAP e ScrollTrigger.
+- [lab-03b-modular](./lab-03b-modular): o lab-03 dividido em módulos.
 
 ## Anotações
 
