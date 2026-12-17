@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>lab-03</title>
+  <style>
+    body { margin: 0; font-family: sans-serif; }
+    canvas { display: block; }
+    #cena { height: 100vh; overflow: hidden; }
+    /* as seções sobem 100vh para passar por cima da cena presa */
+    #secoes { position: relative; z-index: 1; margin-top: -100vh; }
+    section { height: 100vh; box-sizing: border-box; padding: 2rem; }
+    #progresso { position: fixed; z-index: 2; left: 1rem; bottom: 1rem; margin: 0; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./node_modules/three/build/three.module.js",
+        "gsap": "./node_modules/gsap/index.js",
+        "gsap/ScrollTrigger": "./node_modules/gsap/ScrollTrigger.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main id="pagina">
+    <div id="cena"></div>
+    <div id="secoes">
+      <section><h2>Seção 1</h2></section>
+      <section><h2>Seção 2</h2></section>
+      <section><h2>Seção 3</h2></section>
+    </div>
+  </main>
+  <p id="progresso"></p>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
