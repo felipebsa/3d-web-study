@@ -31,6 +31,7 @@ Os temas que eu ainda quero estudar tão no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.md)
 - [lab-02](./lab-02): esfera quicando com luz, material e sombra.
 - [lab-03](./lab-03): esfera controlada pelo scroll com GSAP e ScrollTrigger.
 - [lab-03b-modular](./lab-03b-modular): o lab-03 dividido em módulos.
+- [lab-04-meteoro-torre](./lab-04-meteoro-torre): meteoro caindo atrás de uma torre com rastro de partículas, e um impacto que deixa o céu vermelho.
 
 ## Anotações
 
@@ -41,11 +42,15 @@ Os temas que eu ainda quero estudar tão no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.md)
 | 01 | Cena, câmera, renderizador e o loop de renderização | [English](notes/threejs/01-scene-camera-renderer-loop/notes.en.md) | [Português](notes/threejs/01-scene-camera-renderer-loop/notes.pt-BR.md) |
 | 02 | Setup: npm, importmap e módulos | [English](notes/threejs/02-setup-npm-modulos/notes.en.md) | [Português](notes/threejs/02-setup-npm-modulos/notes.pt-BR.md) |
 | 03 | Luz, material e sombra | [English](notes/threejs/03-luz-material-sombra/notes.en.md) | [Português](notes/threejs/03-luz-material-sombra/notes.pt-BR.md) |
+| 04 | Arquitetura modular | [English](notes/threejs/04-arquitetura-modular/notes.en.md) | [Português](notes/threejs/04-arquitetura-modular/notes.pt-BR.md) |
+| 05 | Carregar e otimizar modelos .glb | [English](notes/threejs/05-carregar-glb/notes.en.md) | [Português](notes/threejs/05-carregar-glb/notes.pt-BR.md) |
+| 06 | Efeitos do lab-04: brilho, rastro e impacto | [English](notes/threejs/06-efeitos-lab-04/notes.en.md) | [Português](notes/threejs/06-efeitos-lab-04/notes.pt-BR.md) |
 
 ### GSAP e scroll
 
 | # | Tema | English | Português |
 |---|---|---|---|
+| 01 | GSAP e ScrollTrigger: tween, timeline, scrub e pin | [English](notes/gsap/01-scrolltrigger-scrub-pin/notes.en.md) | [Português](notes/gsap/01-scrolltrigger-scrub-pin/notes.pt-BR.md) |
 
 ### Blender pra web
 

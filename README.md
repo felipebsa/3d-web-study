@@ -31,6 +31,7 @@ The topics I still want to study are in [ROADMAP.md](ROADMAP.md), as checklists 
 - [lab-02](./lab-02): bouncing sphere with light, material and shadow.
 - [lab-03](./lab-03): sphere driven by scroll with GSAP and ScrollTrigger.
 - [lab-03b-modular](./lab-03b-modular): lab-03 split into modules.
+- [lab-04-meteoro-torre](./lab-04-meteoro-torre): meteor falling behind a tower with a particle trail, and an impact that turns the sky red.
 
 ## Notes
 
@@ -41,11 +42,15 @@ The topics I still want to study are in [ROADMAP.md](ROADMAP.md), as checklists 
 | 01 | Scene, camera, renderer and the render loop | [English](notes/threejs/01-scene-camera-renderer-loop/notes.en.md) | [Português](notes/threejs/01-scene-camera-renderer-loop/notes.pt-BR.md) |
 | 02 | Setup: npm, importmap and modules | [English](notes/threejs/02-setup-npm-modulos/notes.en.md) | [Português](notes/threejs/02-setup-npm-modulos/notes.pt-BR.md) |
 | 03 | Light, material and shadow | [English](notes/threejs/03-luz-material-sombra/notes.en.md) | [Português](notes/threejs/03-luz-material-sombra/notes.pt-BR.md) |
+| 04 | Modular architecture | [English](notes/threejs/04-arquitetura-modular/notes.en.md) | [Português](notes/threejs/04-arquitetura-modular/notes.pt-BR.md) |
+| 05 | Loading and optimizing .glb models | [English](notes/threejs/05-carregar-glb/notes.en.md) | [Português](notes/threejs/05-carregar-glb/notes.pt-BR.md) |
+| 06 | Lab-04 effects: glow, trail and impact | [English](notes/threejs/06-efeitos-lab-04/notes.en.md) | [Português](notes/threejs/06-efeitos-lab-04/notes.pt-BR.md) |
 
 ### GSAP and scroll
 
 | # | Topic | English | Português |
 |---|---|---|---|
+| 01 | GSAP and ScrollTrigger: tween, timeline, scrub and pin | [English](notes/gsap/01-scrolltrigger-scrub-pin/notes.en.md) | [Português](notes/gsap/01-scrolltrigger-scrub-pin/notes.pt-BR.md) |
 
 ### Blender for the web
 
