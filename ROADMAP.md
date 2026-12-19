@@ -27,7 +27,7 @@ The questions under each topic are what I want to be able to answer in my own wo
 
 ### Level 2: intermediate
 
-- [ ] Loading a glb model
+- [x] Loading a glb model
   - What is glTF and why is it the format for the web?
   - How do I find a part of the model by its name?
   - What breaks when the scale or the origin of the model is wrong?
@@ -156,6 +156,5 @@ The questions under each topic are what I want to be able to answer in my own wo
 - In which version three.js dropped the global `THREE` file (I think near 160).
 - The "+Y Up" option in the Blender exporter.
 - The limit of 2 on pixel ratio.
-- Whether three.js `GLTFLoader` reads `EXT_texture_webp`.
 - The three.js version used in lab-03b (do not upgrade in lab-04).
 - The GSAP license on client sites.
