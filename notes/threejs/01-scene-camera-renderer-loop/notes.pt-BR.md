@@ -100,7 +100,7 @@ Depois disso, se o objeto aparece mas fica preto, falta luz pro material. Se a i
 Ordem sugerida:
 
 1. Luz, material e sombra. As luzes são parecidas com as do Blender (o Sun vira luz direcional). A sombra no three.js precisa ser ligada de propósito e pesa no celular.
-2. Importar meu próprio modelo `.glb`. Ainda não faço ideia de como.
+2. Importar meu próprio modelo `.glb`. Feito no lab-04, está em [Carregar e otimizar modelos .glb](../05-carregar-glb/notes.pt-BR.md).
 3. Performance e otimização.
 
 O objetivo não é decorar esse fluxo. É entender o suficiente pra revisar, testar e consertar código gerado por IA.

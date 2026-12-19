@@ -100,7 +100,7 @@ After that, if the object shows up but is black, the material needs light. If th
 Suggested order:
 
 1. Light, material and shadow. The lights are similar to Blender's (the Sun becomes a directional light). Shadows in three.js have to be turned on on purpose and are heavy on phones.
-2. Import my own `.glb` model. I have no idea how yet.
+2. Import my own `.glb` model. Done in lab-04, see [Loading and optimizing .glb models](../05-carregar-glb/notes.en.md).
 3. Performance and optimization.
 
 The goal is not to memorize this flow. It is to understand enough to review, test and fix AI-generated code.
