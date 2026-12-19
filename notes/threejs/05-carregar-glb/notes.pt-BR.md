@@ -56,11 +56,32 @@ Resultado: torre com 0,28 MB e meteoro com 0,30 MB. Os dois saem com Y pra cima 
 
 Esses modelos passaram pelo gltf-transform, não pelo exportador do Blender. A dúvida sobre a opção "+Y Up" do Blender, na nota [Cena, câmera, renderizador e o loop](../01-scene-camera-renderer-loop/notes.pt-BR.md), continua em aberto.
 
-O arquivo do meteoro marca a extensão `EXT_texture_webp` como obrigatória.
+O arquivo do meteoro marca a extensão `EXT_texture_webp` como obrigatória. O `GLTFLoader` do three.js lê essa extensão: conferi no código-fonte do three r187, onde o `GLTFLoader.js` tem a extensão registrada.
+
+## Respostas do roadmap
+
+As três perguntas do tema "Carregando um modelo glb" do [ROADMAP](../../../ROADMAP.pt-BR.md), com as minhas palavras.
+
+### O que é glTF e por que ele é o formato da web?
+
+- glTF significa "GL Transmission Format". Serve pra transmitir 3D pela web de forma otimizada, leve e com carregamento rápido.
+- Ele guarda a malha, o material, as animações e a hierarquia de peças.
+- O `.glb` é a versão em arquivo único (binário).
+- Virou o padrão da web porque é compacto e os navegadores e bibliotecas 3D leem bem.
+
+### Como eu acho uma parte do modelo pelo nome?
+
+- Pelo código, com o método `getObjectByName` do three.js. Eu passo o nome da peça e ele devolve a peça, e aí eu posso mexer só nela (ex.: abrir uma porta, puxar uma gaveta).
+- Os nomes vêm do Blender. Por isso vale nomear e separar bem as peças antes de exportar. Sem nome decente não dá pra animar uma peça de cada vez.
+
+### O que quebra quando a escala ou a origem do modelo tá errada?
+
+- Escala errada: o modelo aparece gigante, minúsculo ou invisível, ou a câmera fica dentro dele.
+- Origem errada: o modelo gira ou escala em torno do ponto errado (exemplo do lab-04: o meteoro girava pela base).
+- Isso traz consequências com o `near`/`far` da câmera: o modelo pode ser cortado (não aparecer) ou ser visto de um jeito estranho.
 
 ## Pra conferir depois
 
-- Se o `GLTFLoader` do three.js lê `EXT_texture_webp` (não confirmado).
 - A versão do three.js usada no lab-03b (não atualizar no lab-04).
 
 Lab relacionado: [lab-04-meteoro-torre](../../../lab-04-meteoro-torre/README.pt-BR.md)

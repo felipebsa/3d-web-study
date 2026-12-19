@@ -56,11 +56,32 @@ Result: tower at 0.28 MB and meteor at 0.30 MB. Both come out with Y up (Y-up) a
 
 These models went through gltf-transform, not the Blender exporter. The question about Blender's "+Y Up" option, in [Scene, camera, renderer and the render loop](../01-scene-camera-renderer-loop/notes.en.md), is still open.
 
-The meteor file marks the `EXT_texture_webp` extension as required.
+The meteor file marks the `EXT_texture_webp` extension as required. three.js `GLTFLoader` reads this extension: I checked the three r187 source, where `GLTFLoader.js` registers the extension.
+
+## Roadmap answers
+
+The three questions of the "Loading a glb model" topic in the [ROADMAP](../../../ROADMAP.md), in my own words.
+
+### What is glTF and why is it the web's format?
+
+- glTF stands for "GL Transmission Format". It transmits 3D over the web in an optimized, light and fast-loading way.
+- It stores the mesh, material, animations and the hierarchy of parts.
+- `.glb` is the single-file (binary) version.
+- It became the web standard because it is compact and browsers and 3D libraries read it well.
+
+### How do I find a part of the model by name?
+
+- In code, with three.js's `getObjectByName` method. I pass the part's name and it returns the part, so I can move only that one (e.g. open a door, pull a drawer).
+- The names come from Blender. So it pays to name and separate the parts well before exporting. Without decent names I cannot animate one part at a time.
+
+### What breaks when the model's scale or origin is wrong?
+
+- Wrong scale: the model looks huge, tiny or invisible, or the camera ends up inside it.
+- Wrong origin: the model rotates or scales around the wrong point (lab-04 example: the meteor rotated around its base).
+- This has consequences with the camera's `near`/`far`: the model can get clipped (not show up) or look odd.
 
 ## To check later
 
-- Whether three.js `GLTFLoader` reads `EXT_texture_webp` (not confirmed).
 - The three.js version used in lab-03b (do not upgrade in lab-04).
 
 Related lab: [lab-04-meteoro-torre](../../../lab-04-meteoro-torre/README.md)
