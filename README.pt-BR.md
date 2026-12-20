@@ -43,7 +43,7 @@ Os temas que eu ainda quero estudar tão no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.md)
 | 02 | Setup: npm, importmap e módulos | [English](notes/threejs/02-setup-npm-modulos/notes.en.md) | [Português](notes/threejs/02-setup-npm-modulos/notes.pt-BR.md) |
 | 03 | Luz, material e sombra | [English](notes/threejs/03-luz-material-sombra/notes.en.md) | [Português](notes/threejs/03-luz-material-sombra/notes.pt-BR.md) |
 | 04 | Arquitetura modular | [English](notes/threejs/04-arquitetura-modular/notes.en.md) | [Português](notes/threejs/04-arquitetura-modular/notes.pt-BR.md) |
-| 05 | Carregar e otimizar modelos .glb | [English](notes/threejs/05-carregar-glb/notes.en.md) | [Português](notes/threejs/05-carregar-glb/notes.pt-BR.md) |
+| 05 | Carregar, usar e otimizar modelos .glb | [English](notes/threejs/05-carregar-glb/notes.en.md) | [Português](notes/threejs/05-carregar-glb/notes.pt-BR.md) |
 | 06 | Efeitos do lab-04: brilho, rastro e impacto | [English](notes/threejs/06-efeitos-lab-04/notes.en.md) | [Português](notes/threejs/06-efeitos-lab-04/notes.pt-BR.md) |
 
 ### GSAP e scroll

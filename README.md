@@ -43,7 +43,7 @@ The topics I still want to study are in [ROADMAP.md](ROADMAP.md), as checklists 
 | 02 | Setup: npm, importmap and modules | [English](notes/threejs/02-setup-npm-modulos/notes.en.md) | [Português](notes/threejs/02-setup-npm-modulos/notes.pt-BR.md) |
 | 03 | Light, material and shadow | [English](notes/threejs/03-luz-material-sombra/notes.en.md) | [Português](notes/threejs/03-luz-material-sombra/notes.pt-BR.md) |
 | 04 | Modular architecture | [English](notes/threejs/04-arquitetura-modular/notes.en.md) | [Português](notes/threejs/04-arquitetura-modular/notes.pt-BR.md) |
-| 05 | Loading and optimizing .glb models | [English](notes/threejs/05-carregar-glb/notes.en.md) | [Português](notes/threejs/05-carregar-glb/notes.pt-BR.md) |
+| 05 | Loading, using and optimizing .glb models | [English](notes/threejs/05-carregar-glb/notes.en.md) | [Português](notes/threejs/05-carregar-glb/notes.pt-BR.md) |
 | 06 | Lab-04 effects: glow, trail and impact | [English](notes/threejs/06-efeitos-lab-04/notes.en.md) | [Português](notes/threejs/06-efeitos-lab-04/notes.pt-BR.md) |
 
 ### GSAP and scroll
